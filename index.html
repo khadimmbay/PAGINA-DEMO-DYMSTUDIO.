@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DYMSTUDIO — Scegli una demo</title>
+<meta name="description" content="Demo DYMSTUDIO per barbieri, parrucchieri e ristoranti: BLACKLINE, MAISON ÉLÉA e ATELIER 27. Concept dimostrativi, dati e attività non reali.">
+<style>
+:root{--ink:#171914;--paper:#f2f1ea;--muted:#756f64;--line:#ddd6c8;--gold:#c6a15b;--dark:#11100e;--cream:#efe3d0;--bronze:#7a4b2d;--wa:#128c4a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+a{color:inherit}.wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
+header{padding:24px 0;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:850;letter-spacing:.22em}.brand span{color:var(--gold)}
+.header-actions{display:flex;gap:10px;align-items:center}.pill{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:750;background:rgba(255,255,255,.45)}
+.pill.whatsapp{background:var(--wa);border-color:var(--wa);color:#fff}
+.hero{padding:58px 0 34px;max-width:920px}.eyebrow{text-transform:uppercase;letter-spacing:.18em;color:var(--gold);font-weight:800;font-size:.78rem;margin:0 0 16px}
+h1,h2,h3{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-weight:850;letter-spacing:-.045em}.hero h1 span{color:#8b8174}.topbar{background:#11100e;color:#f4efe6;text-align:center;padding:10px 16px;font-size:.86rem;font-weight:700}
+h1{font-size:clamp(3rem,8vw,6.4rem);line-height:.94;margin:0 0 22px}h2{font-size:clamp(2.1rem,5vw,4rem);line-height:1.02;margin:0 0 18px}h3{font-size:2rem;margin:0 0 10px}
+.lead{font-size:clamp(1.05rem,2vw,1.28rem);color:#453e35;max-width:780px;margin:0}.concept-note{display:inline-block;margin-top:24px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:rgba(255,255,255,.5);font-size:.92rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:30px 0 26px}
+.card{border:1px solid var(--line);border-radius:28px;overflow:hidden;background:#fffaf2;box-shadow:0 18px 55px rgba(55,42,25,.10);display:flex;flex-direction:column}
+.visual{min-height:225px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.visual:after{content:"";position:absolute;width:250px;height:250px;border:1px solid currentColor;border-radius:50%;right:-105px;bottom:-135px;opacity:.22}
+.sector{text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;font-weight:850}.visual h3{font-size:clamp(2rem,4vw,3.1rem);line-height:1;position:relative;z-index:1}
+.blackline .visual{background:linear-gradient(145deg,#070707,#211c15);color:#eadfc8}.blackline .sector{color:#c9a45c}
+.maison .visual{background:linear-gradient(145deg,#f7eddc,#dbc7ab);color:#4b3d31}.maison .sector{color:#8a6a4b}
+.atelier .visual{background:linear-gradient(145deg,#281a12,#654027);color:#f4e5cf}.atelier .sector{color:#e0b67f}
+.content{padding:25px;display:flex;flex-direction:column;gap:16px;flex:1}.content p{margin:0;color:#4a4339}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;color:var(--muted)}li{position:relative;padding-left:22px}li:before{content:"—";position:absolute;left:0;color:var(--gold)}
+.price{font-weight:800;color:#3d352b}.small{font-size:.88rem;color:var(--muted)}
+.button{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:999px;padding:13px 20px;background:var(--ink);color:#fff;text-decoration:none;font-weight:850;margin-top:auto;transition:transform .18s ease,opacity .18s ease}.button:hover{transform:translateY(-2px);opacity:.92}
+.preview{margin:34px 0 72px;border:1px solid var(--line);border-radius:30px;background:#fffaf2;overflow:hidden}
+.preview-head{padding:30px 32px 0}.preview-head p{color:var(--muted);max-width:760px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;padding:8px 32px 24px}.tab{position:relative;z-index:2;touch-action:manipulation;border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px 16px;font:inherit;font-weight:800;cursor:pointer}.tab[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.browser-bar{display:flex;align-items:center;gap:8px;margin:0 32px;padding:12px 16px;border:1px solid var(--line);border-bottom:0;border-radius:18px 18px 0 0;background:#e9e2d5;color:#6f675c;font-size:.85rem}.browser-bar i{width:10px;height:10px;border-radius:50%;background:#b8aa94;display:block}.browser-bar span{margin:0 auto;background:rgba(255,255,255,.65);border-radius:999px;padding:4px 14px}.preview-body{margin:0 32px 32px;border-radius:0 0 24px 24px;border-radius:24px;padding:34px;min-height:330px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;transition:background .25s ease,color .25s ease}
+.preview-body.dark{background:linear-gradient(145deg,#080808,#211c15);color:#f0e5d0}.preview-body.light{background:linear-gradient(145deg,#f8efe0,#e0cdb2);color:#46382d}.preview-body.warm{background:linear-gradient(145deg,#2a1b12,#68432a);color:#f5e7d2}
+.preview-kicker{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:850;opacity:.78}.preview-title{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.5rem,6vw,5rem);line-height:.95;margin:12px 0}.preview-text{max-width:680px;font-size:1.08rem}.preview-meta{display:flex;justify-content:space-between;gap:20px;align-items:end;flex-wrap:wrap}.preview-meta p{margin:0;max-width:650px;opacity:.82}.preview-body .button{background:#fff;color:#151310;min-width:220px}
+.section{border-top:1px solid var(--line);padding:68px 0}.section>p{color:var(--muted);max-width:800px;font-size:1.08rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.step{border:1px solid var(--line);border-radius:24px;padding:26px;background:rgba(255,255,255,.42)}.num{color:var(--gold);font-weight:900;letter-spacing:.14em}.step h3{font-size:1.65rem;margin:18px 0 10px}.step p{color:var(--muted);margin:0}
+.compare{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.compare article{border-top:3px solid var(--gold);padding-top:20px}.compare p{color:var(--muted)}
+.cta{margin:0 0 78px;border-radius:32px;padding:42px;background:var(--dark);color:#f6efe3;display:grid;grid-template-columns:1.35fr .65fr;gap:34px;align-items:center}.cta p{color:#cfc5b6;font-size:1.08rem}.cta-actions{display:grid;gap:12px}.cta .button{margin:0}.cta .wa{background:var(--wa);color:#fff}.cta .ig{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff}
+footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--muted);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.sticky-wa{position:fixed;right:20px;bottom:20px;z-index:20;display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#fff;text-decoration:none;font-weight:900;border-radius:999px;padding:15px 20px;box-shadow:0 16px 42px rgba(0,0,0,.28)}
+@media(max-width:920px){.cards,.steps,.compare{grid-template-columns:1fr}.cta{grid-template-columns:1fr}.hero{padding-top:38px}.visual{min-height:190px}}
+@media(max-width:560px){.wrap{width:calc(100% - 28px)}header{align-items:flex-start}.header-actions .pill:not(.whatsapp){display:none}.preview-head{padding:24px 22px 0}.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:8px 22px 20px}.tab{padding:10px 6px;font-size:.82rem}.preview-body{margin:0 22px 22px;padding:26px}.cta{padding:28px}.sticky-wa{left:14px;right:14px;justify-content:center}footer{padding-bottom:104px}}
+</style>
+</head>
+<body>
+<div class="topbar">Concept dimostrativi DYMSTUDIO — attività, dati e prezzi non reali</div>
+<div class="wrap">
+<header>
+  <div class="brand">DYM<span>STUDIO</span></div>
+  <nav class="header-actions" aria-label="Contatti DYMSTUDIO">
+    <a class="pill" href="https://www.instagram.com/dymstudio.web/" target="_blank" rel="noopener">Instagram @dymstudio.web</a>
+    <a class="pill whatsapp" href="https://wa.me/393889533413?text=Buongiorno%20DYMSTUDIO%2C%20ho%20visto%20le%20vostre%20demo%20e%20vorrei%20ricevere%20informazioni%20per%20un%20sito%20web%20per%20la%20mia%20attivit%C3%A0." target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <p class="eyebrow">Siti web per attività e imprese</p>
+  <h1>Siti per attività che vogliono farsi scegliere.<br><span>Scegli una demo.</span></h1>
+  <p class="lead">Tre concept, tre settori, tre identità diverse. Ogni demo mostra come un sito può presentare servizi, prezzi o menu e guidare il cliente verso prenotazione e contatto senza giri inutili.</p>
+  <span class="concept-note">Concept dimostrativi DYMSTUDIO — dati e attività non reali</span>
+</section>
+
+<section class="cards" aria-label="Demo DYMSTUDIO">
+  <article class="card blackline">
+    <div class="visual"><div class="sector">Demo barber</div><h3>BLACKLINE</h3></div>
+    <div class="content">
+      <p>“Linee nette. Zero scorciatoie.” Un sito essenziale per un barber shop su appuntamento: listino chiaro e prenotazione in un tocco.</p>
+      <ul><li>Ogni servizio prenota su WhatsApp</li><li>Presentazione, gallery e orari</li><li>Pensato per il telefono</li></ul>
+      <p class="price">Taglio classico · €25 &nbsp; Barba a rasoio · €18</p>
+      <p class="small">Concept dimostrativo DYMSTUDIO — dati e attività non reali.</p>
+      <a class="button" href="https://khadimmbay.github.io/blackline-barber./" target="_blank" rel="noopener">Apri la demo BLACKLINE</a>
+    </div>
+  </article>
+  <article class="card maison">
+    <div class="visual"><div class="sector">Demo parrucchiere</div><h3>MAISON ÉLÉA</h3></div>
+    <div class="content">
+      <p>“Beauty is an art.” Un sito raffinato per un salone che vende consulenza, colore e tempo per sé.</p>
+      <ul><li>Listino taglio, colore e trattamenti</li><li>Salone, gallery e team</li><li>Prenotazione WhatsApp</li></ul>
+      <p class="price">Taglio donna · €45 &nbsp; Colore · da €60</p>
+      <p class="small">Concept dimostrativo DYMSTUDIO — dati e attività non reali.</p>
+      <a class="button" href="https://khadimmbay.github.io/maison-elea-demo/" target="_blank" rel="noopener">Apri la demo MAISON ÉLÉA</a>
+    </div>
+  </article>
+  <article class="card atelier">
+    <div class="visual"><div class="sector">Demo ristorante</div><h3>ATELIER 27</h3></div>
+    <div class="content">
+      <p>“La cucina italiana, senza tempo.” Un sito elegante per raccontare il locale, presentare l’esperienza e facilitare la prenotazione.</p>
+      <ul><li>Identità e filosofia del ristorante</li><li>Menu, sala, cantina e gallery</li><li>Prenotazione tavolo e contatti</li></ul>
+      <p class="price">Menu e prezzi puramente dimostrativi</p>
+      <p class="small">Concept dimostrativo DYMSTUDIO — dati e attività non reali.</p>
+      <a class="button" href="https://khadimmbay.github.io/atelier-27/" target="_blank" rel="noopener">Apri la demo ATELIER 27</a>
+    </div>
+  </article>
+</section>
+
+<section class="preview" aria-label="Anteprima delle demo">
+  <div class="preview-head">
+    <p class="eyebrow">Anteprima delle demo</p>
+    <h2>Tre stili, stessa chiarezza.</h2>
+    <p>Seleziona un settore per vedere il carattere del concept. La demo completa si apre dal pulsante nella scheda o nell’anteprima.</p>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Seleziona demo">
+    <button type="button" class="tab" role="tab" aria-selected="true" data-demo="blackline">BLACKLINE</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" data-demo="maison">MAISON ÉLÉA</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" data-demo="atelier">ATELIER 27</button>
+  </div>
+  <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span id="previewAddress">blackline — demo DYMSTUDIO</span><b>↗</b></div>
+  <div class="preview-body dark" id="previewBody">
+    <div>
+      <div class="preview-kicker" id="previewKicker">BLACKLINE — Demo barber</div>
+      <div class="preview-title" id="previewTitle">Linee nette.<br>Zero scorciatoie.</div>
+      <p class="preview-text" id="previewText">Taglio, barba e rifinitura a rasoio. Servizi, prezzi e prenotazione WhatsApp in un unico percorso.</p>
+    </div>
+    <div class="preview-meta">
+      <p id="previewMeta">Concept dimostrativo DYMSTUDIO — nome, indirizzo, prezzi e contatti sono inventati.</p>
+      <a class="button" id="previewLink" href="https://khadimmbay.github.io/blackline-barber./" target="_blank" rel="noopener">Apri la demo completa</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <p class="eyebrow">Il problema</p>
+  <h2>Instagram mostra i lavori. Ma dove trova il cliente prezzi e prenotazioni?</h2>
+  <p>Un profilo social attira l’attenzione; il sito chiude il cerchio e trasforma la curiosità in una richiesta concreta.</p>
+  <div class="steps">
+    <article class="step"><div class="num">01 — PREZZI</div><h3>Listino o menu chiari</h3><p>Servizi, prezzi e informazioni essenziali visibili subito, senza dover scrivere in DM.</p></article>
+    <article class="step"><div class="num">02 — PRENOTAZIONE</div><h3>Un tocco e sei in contatto</h3><p>WhatsApp, telefono o richiesta di prenotazione raggiungibili senza moduli lunghi.</p></article>
+    <article class="step"><div class="num">03 — FIDUCIA</div><h3>Chi sei, dove sei, quando sei aperto</h3><p>Presentazione, foto, orari e mappa in un unico posto, anche per chi arriva da Google.</p></article>
+  </div>
+</section>
+
+<section class="section">
+  <p class="eyebrow">Quale stile è più vicino alla tua attività?</p>
+  <h2>Stessa struttura che converte, tre personalità diverse.</h2>
+  <div class="compare">
+    <article><h3>BLACKLINE</h3><p><strong>Per un barber.</strong> Atmosfera scura, essenziale e diretta. Ottone su nero, listino rapido e prenotazione immediata.</p></article>
+    <article><h3>MAISON ÉLÉA</h3><p><strong>Per un salone.</strong> Atmosfera chiara ed editoriale. Crema, sabbia e serif eleganti per valorizzare consulenza e trattamenti.</p></article>
+    <article><h3>ATELIER 27</h3><p><strong>Per un ristorante.</strong> Atmosfera calda e contemporanea. Racconto, esperienza e prenotazione del tavolo in primo piano.</p></article>
+  </div>
+</section>
+
+<section class="cta">
+  <div>
+    <p class="eyebrow">Parliamone</p>
+    <h2>Vuoi un sito così, con i dati veri della tua attività?</h2>
+    <p>Scrivici su WhatsApp o Instagram: dicci il tuo settore e raccontaci la tua attività. Ti rispondiamo con i prossimi passi, senza impegno.</p>
+  </div>
+  <div class="cta-actions">
+    <a class="button wa" href="https://wa.me/393889533413?text=Buongiorno%20DYMSTUDIO%2C%20ho%20visto%20le%20vostre%20demo%20e%20vorrei%20ricevere%20informazioni%20per%20un%20sito%20web%20per%20la%20mia%20attivit%C3%A0." target="_blank" rel="noopener">Richiedi informazioni su WhatsApp</a>
+    <a class="button ig" href="https://www.instagram.com/dymstudio.web/" target="_blank" rel="noopener">Instagram @dymstudio.web</a>
+  </div>
+</section>
+</main>
+<footer><span>DYMSTUDIO — Siti web per attività e imprese</span><span>BLACKLINE · MAISON ÉLÉA · ATELIER 27 sono concept dimostrativi.</span></footer>
+</div>
+<a class="sticky-wa" href="https://wa.me/393889533413?text=Buongiorno%20DYMSTUDIO%2C%20ho%20visto%20le%20vostre%20demo%20e%20vorrei%20ricevere%20informazioni%20per%20un%20sito%20web%20per%20la%20mia%20attivit%C3%A0." target="_blank" rel="noopener" aria-label="Contatta DYMSTUDIO su WhatsApp">WhatsApp · Richiedi informazioni</a>
+<script>
+(function () {
+  var demos = {
+    blackline: {theme:'dark', kicker:'BLACKLINE — Demo barber', title:'Linee nette.<br>Zero scorciatoie.', text:'Taglio, barba e rifinitura a rasoio. Servizi, prezzi e prenotazione WhatsApp in un unico percorso.', meta:'Concept dimostrativo DYMSTUDIO — nome, indirizzo, prezzi e contatti sono inventati.', href:'https://khadimmbay.github.io/blackline-barber./', address:'blackline — demo DYMSTUDIO'},
+    maison: {theme:'light', kicker:'MAISON ÉLÉA — Demo parrucchiere', title:'Beauty<br>is an art.', text:'Colore, consulenza e trattamenti presentati con un linguaggio raffinato, chiaro e rassicurante.', meta:'Concept dimostrativo DYMSTUDIO — servizi, prezzi, team e contatti sono di esempio.', href:'https://khadimmbay.github.io/maison-elea-demo/', address:'maison-elea — demo DYMSTUDIO'},
+    atelier: {theme:'warm', kicker:'ATELIER 27 — Demo ristorante', title:'La cucina italiana,<br>senza tempo.', text:'Tradizione, ricerca e ingredienti selezionati. Un’esperienza gastronomica raccontata con eleganza.', meta:'Concept dimostrativo DYMSTUDIO — nome, menu, prezzi, indirizzo e contatti sono fittizi.', href:'https://khadimmbay.github.io/atelier-27/', address:'atelier-27 — demo DYMSTUDIO'}
+  };
+
+  function selectDemo(key, selectedTab) {
+    var demo = demos[key];
+    if (!demo) return;
+    var tabs = document.querySelectorAll('.tab[data-demo]');
+    Array.prototype.forEach.call(tabs, function (tab) {
+      tab.setAttribute('aria-selected', tab === selectedTab ? 'true' : 'false');
+    });
+    var preview = document.getElementById('previewBody');
+    if (preview) preview.className = 'preview-body ' + demo.theme;
+    var fields = {
+      previewAddress: demo.address,
+      previewKicker: demo.kicker,
+      previewText: demo.text,
+      previewMeta: demo.meta
+    };
+    Object.keys(fields).forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.textContent = fields[id];
+    });
+    var title = document.getElementById('previewTitle');
+    if (title) title.innerHTML = demo.title;
+    var link = document.getElementById('previewLink');
+    if (link) link.href = demo.href;
+  }
+
+  function initPreview() {
+    var tabs = document.querySelectorAll('.tab[data-demo]');
+    Array.prototype.forEach.call(tabs, function (tab) {
+      tab.addEventListener('click', function () {
+        selectDemo(tab.getAttribute('data-demo'), tab);
+      });
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initPreview);
+  } else {
+    initPreview();
+  }
+})();
+</script>
+</body>
+</html>
